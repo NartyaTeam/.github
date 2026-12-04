@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Nartya Team, des projets autour de l'univers anime et manga">
+<style>
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.tw{animation:none}}
+</style>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#A58AD6"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset=".45" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="m"><rect width="1280" height="400" fill="url(#fade)"/></mask>
+<clipPath id="r"><rect width="1280" height="400" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1280" height="400" fill="#1F1D24"/>
+<rect width="1280" height="400" fill="url(#dots)" opacity=".28" mask="url(#m)"/>
+<path d="M1280 34L900 37L1280 41Z" fill="#FF7040" opacity="0.35"/><path d="M1280 74L1060 77L1280 81Z" fill="#FF7040" opacity="0.2"/><path d="M1280 306L1010 309L1280 313Z" fill="#FF7040" opacity="0.22"/><path d="M1280 346L860 349L1280 353Z" fill="#FF7040" opacity="0.35"/><path d="M1280 372L1100 375L1280 379Z" fill="#FF7040" opacity="0.18"/>
+<g transform="translate(40 42) scale(.31)"><path fill="#FF7040" d="M292 176C220 208 168 266 168 348C168 440 248 496 263 575C281 680 254 749 184 788L212 836C310 836 380 764 380 664V552L624 820H690C744 820 772 792 772 734V484C816 453 836 408 832 348L852 168L744 252Q702 241 656 256L540 184L552 340C548 405 585 456 648 488V632L388 344C325 275 252 244 292 176Z"/>
+<path fill="#1F1D24" d="M604 344L676 372L652 400L612 384ZM788 340L720 372L740 400L780 384Z"/></g>
+<text x="360" y="128" font-family="'Yu Gothic UI', 'Hiragino Sans', 'Noto Sans JP', Meiryo, sans-serif" font-size="22" letter-spacing="8" fill="#A58AD6">ナルティア・チーム</text>
+<text x="354" y="218" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="2" fill="#FAF7F5">NARTYA <tspan fill="#FF7040">TEAM</tspan></text>
+<rect x="360" y="244" width="96" height="6" rx="3" fill="#FF7040"/>
+<text x="360" y="296" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" fill="#B9B3C2">Des projets autour de l'univers <tspan fill="#FAF7F5" font-weight="700">anime &amp; manga</tspan></text>
+<path class="tw" style="animation-delay:0s" fill="#FFC56E" d="M1130 106L1134.84 123.16L1152 128L1134.84 132.84L1130 150L1125.16 132.84L1108 128L1125.16 123.16Z"/><path class="tw" style="animation-delay:0.9s" fill="#A58AD6" d="M1186 219L1188.86 229.14L1199 232L1188.86 234.86L1186 245L1183.14 234.86L1173 232L1183.14 229.14Z"/><path class="tw" style="animation-delay:1.7s" fill="#FFC56E" d="M1050 253L1051.98 260.02L1059 262L1051.98 263.98L1050 271L1048.02 263.98L1041 262L1048.02 260.02Z"/><path class="tw" style="animation-delay:1.2s" fill="#A58AD6" d="M62 59L64.42 67.58L73 70L64.42 72.42L62 81L59.58 72.42L51 70L59.58 67.58Z"/>
+</g>
+</svg>
