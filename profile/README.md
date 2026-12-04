@@ -32,10 +32,6 @@ et lire, un endroit pour suivre où on en est, de quoi partager un épisode entr
 <td width="96" align="center"><a href="https://nartya.app"><img src="https://raw.githubusercontent.com/NartyaTeam/.github/main/profile/assets/icon-movies.png" alt="" width="64" /></a></td>
 <td><a href="https://nartya.app"><b>Nartya Movies</b></a><br />Films et séries en VF et VOSTFR, avec le même compte.<br /><sub>Via le Hub</sub></td>
 </tr>
-<tr>
-<td width="96" align="center"><a href="https://nartya.app"><img src="https://raw.githubusercontent.com/NartyaTeam/.github/main/profile/assets/icon-fm.png" alt="" width="64" /></a></td>
-<td><a href="https://nartya.app"><b>Nartya FM</b></a><br />Musique à la demande, playlists, paroles et radios en direct.<br /><sub>Via le Hub</sub></td>
-</tr>
 </table>
 
 Le code de **Nartya Anime** est [public](https://github.com/NartyaTeam/nartya). Tout se télécharge depuis [nartya.app](https://nartya.app).
